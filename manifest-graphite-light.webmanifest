@@ -1,0 +1,25 @@
+{
+  "name": "easy.list – Vorräte & Einkauf",
+  "short_name": "easy.list",
+  "description": "Deine persönliche Vorratsliste und Einkaufsliste",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f5f5",
+  "theme_color": "#515762",
+  "lang": "de",
+  "icons": [
+    {
+      "src": "icons/graphite-light/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/graphite-light/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
