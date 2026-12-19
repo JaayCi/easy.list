@@ -1,11 +1,19 @@
-# easy.list – Beta 1.16
+# easy.list – Beta 1.19
 
 ## Veröffentlichung
-ZIP vollständig entpacken. Alle enthaltenen Dateien und den Ordner icons im Hauptverzeichnis des bestehenden GitHub-Repositories hochladen, bestehende Dateien ersetzen und Commit durchführen.
+ZIP vollständig entpacken. Alle enthaltenen Dateien (keine Unterordner mehr) im Hauptverzeichnis des bestehenden GitHub-Repositories hochladen, bestehende Dateien ersetzen und Commit durchführen.
 Repository: https://github.com/JaayCi/easy.list
 App: https://jaayci.github.io/easy.list/
 
 ## Neuerungen
+- Rückgängig für den letzten Einkauf bzw. Sammeleinkauf.
+- Alles gekauft für die aktuell angezeigte Einkaufsliste.
+- Produktvorschläge bei Namenseingabe, Filter für fehlende Vorräte und frei sortierbare Kategorien.
+- Nur Da und Fehlt; mit einem Tipp wechseln. Bisher knappe Artikel bleiben auf der Einkaufsliste. Alte Mengen werden nicht übernommen.
+- Einstellungen ohne Zahnrad in der Überschrift.
+- Ursprüngliches App-Icon wieder direkt als Standard verlinkt. Alle Farbvarianten liegen im Hauptverzeichnis.
+- Bei einem bereits installierten falschen Symbol zunächst Backup exportieren, dann nach dem Update über Safari neu zum Home-Bildschirm hinzufügen.
+
 - Einführung nach der Namenseingabe, jederzeit über Einstellungen → Kurzanleitung wiederholbar.
 - 13 frei auswählbare Kategorien (mindestens eine zum Start), passende Standardartikel für 12 davon; Sonstiges ist frei befüllbar.
 - Weitere Kategorien können später über Einstellungen hinzugefügt oder gelöscht werden.

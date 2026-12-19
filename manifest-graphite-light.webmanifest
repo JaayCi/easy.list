@@ -10,13 +10,13 @@
   "lang": "de",
   "icons": [
     {
-      "src": "icons/graphite-light/icon-192.png",
+      "src": "icon-graphite-light-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any maskable"
     },
     {
-      "src": "icons/graphite-light/icon-512.png",
+      "src": "icon-graphite-light-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
